@@ -9,5 +9,6 @@ Simple and user-friendly interface.
 Built with pure HTML, CSS, and JavaScript without external frameworks.
 
 ## Installation
+```bash
 git clone https://github.com/Farhanshaikh18/MemeApp
 cd MemeApp
